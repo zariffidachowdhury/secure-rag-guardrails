@@ -16,7 +16,7 @@ Design goals:
   - Deterministic + explainable: every decision returns the patterns that fired.
   - Fail closed by policy, not silently — the caller decides what to do.
 
-Author: Zarif Fida Chowdhury  -  https://zariffidachowdhury.github.io/portfolio/
+Author: Zarif Fida Chowdhury  -  https://zariffidachowdhury.github.io/
 License: MIT
 """
 
